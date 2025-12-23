@@ -4,10 +4,10 @@ sidebarTitle: "Gemini Native Format"
 description: "Show contents object structure"
 ---
 
-POSThttps://api.apimart.ai/v1beta/models/{model}:{method}Try itcURLPythonJavaScriptGoJavaPHPRubyCopy
+POSThttps://api.dashlyai.cc/v1beta/models/{model}:{method}Try itcURLPythonJavaScriptGoJavaPHPRubyCopy
 ```shiki
 curl --request POST \
-  --url https://api.apimart.ai/v1beta/models/gemini-2.5-pro:generateContent \
+  --url https://api.dashlyai.cc/v1beta/models/gemini-2.5-pro:generateContent \
   --header 'Authorization: Bearer <token>' \
   --header 'Content-Type: application/json' \
   --data '{
@@ -75,7 +75,7 @@ curl --request POST \
 ```
 ## [​](#authorizations)Authorizations
 
-[​](#param-authorization)AuthorizationstringrequiredAll API endpoints require Bearer Token authenticationGet your API Key:Visit the [API Key Management Page](https://apimart.ai/console/token) to get your API KeyAdd it to the request header:Copy
+[​](#param-authorization)AuthorizationstringrequiredAll API endpoints require Bearer Token authenticationGet your API Key:Visit the [API Key Management Page](https://dashlyai.cc/console/token) to get your API KeyAdd it to the request header:Copy
 ```shiki
 Authorization: Bearer YOUR_API_KEY
 
@@ -89,7 +89,7 @@ Authorization: Bearer YOUR_API_KEY
 - `gemini-2.5-flash-lite` - Gemini 2.5 Flash Lite
 - `gemini-2.5-pro-thinking` - Gemini 2.5 Pro Deep Thinking
 
-[​](#param-method)methodenum<string>requiredGeneration method (recommended: `generateContent` for quick start):
+[​](#param-method)method enum (string) required Generation method (recommended: `generateContent` for quick start):
 
 - `generateContent`: Wait for complete response and return at once
 - `streamGenerateContent`: Stream response, return content in chunks

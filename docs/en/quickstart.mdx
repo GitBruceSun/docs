@@ -9,7 +9,7 @@ description: ""
 Welcome to our API services! This guide helps you quickly get started with image and video generation.
 ## [​](#step-1:-get-an-api-key)Step 1: Get an API Key
 
-1. Visit the [API Key Management page](https://apimart.ai/console/token)
+1. Visit the [API Key Management page](https://dashlyai.cc/console/token)
 2. Sign in to your account
 3. Create a new API key
 4. Save your key securely (it is shown only once)
@@ -37,7 +37,7 @@ We provide multiple AI models to choose from.
 
 Copy
 ```shiki
-curl -X POST https://api.apimart.ai/v1/chat/completions \
+curl -X POST https://api.dashlyai.cc/v1/chat/completions \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -55,7 +55,7 @@ curl -X POST https://api.apimart.ai/v1/chat/completions \
 
 Copy
 ```shiki
-curl -X POST https://api.apimart.ai/v1/images/generations \
+curl -X POST https://api.dashlyai.cc/v1/images/generations \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -70,7 +70,7 @@ curl -X POST https://api.apimart.ai/v1/images/generations \
 
 Copy
 ```shiki
-curl -X POST https://api.apimart.ai/v1/videos/generations \
+curl -X POST https://api.dashlyai.cc/v1/videos/generations \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -86,7 +86,7 @@ curl -X POST https://api.apimart.ai/v1/videos/generations \
 Because we use asynchronous processing, you need to query task status to obtain results.
 Copy
 ```shiki
-curl -X GET https://api.apimart.ai/v1/tasks/YOUR_TASK_ID \
+curl -X GET https://api.dashlyai.cc/v1/tasks/YOUR_TASK_ID \
   -H "Authorization: Bearer YOUR_API_KEY"
 
 ```

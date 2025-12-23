@@ -11,11 +11,11 @@ description: ""
 1. **ChatBox がインストールされている**  
    
    [ChatBox GitHub](https://github.com/Bin-Huang/chatbox) からお使いの OS に適したバージョンをダウンロードしてインストールするか、[ChatBox 公式サイト](https://chatboxai.app/) にアクセスしてください
-2. **APIMart API キーを取得済み**  
+2. **DashlyAI API キーを取得済み**  
    
-   [APIMart コンソール](https://apimart.ai/console/token) にログインして、API キー（`sk-` で始まる）を取得してください
+   [DashlyAI コンソール](https://dashlyai.cc/console/token) にログインして、API キー（`sk-` で始まる）を取得してください
 
-**ヒント：** APIMart アカウントをお持ちでない場合は、まず [APIMart](https://apimart.ai) で登録して API キーを取得してください。
+**ヒント：** DashlyAI アカウントをお持ちでない場合は、まず [DashlyAI](https://dashlyai.cc) で登録して API キーを取得してください。
 ## [​](#ステップ-1:-chatbox-を起動して設定を開始)ステップ 1: ChatBox を起動して設定を開始
 
 ChatBox を初めて起動するか、新しい AI プロバイダーを追加する場合：
@@ -26,7 +26,7 @@ ChatBox を初めて起動するか、新しい AI プロバイダーを追加�
 4. すでに設定済みの場合は、左下の **⚙️ 設定** アイコンをクリックするか、ショートカット `Ctrl+,` (Windows/Linux) / `Cmd+,` (macOS) を使用します
 
 ![ChatBox 設定ウィザード](/assets/images/ja_integrations_chatbox/a6b4b59a_main-interface.png)
-## [​](#ステップ-2:-apimart-api-を設定する)ステップ 2: APIMart API を設定する
+## [​](#ステップ-2:-dashlyai-api-を設定する)ステップ 2: DashlyAI API を設定する
 
 ### [​](#2-1-ai-モデルプロバイダーを選択)2.1 AI モデルプロバイダーを選択
 
@@ -42,8 +42,8 @@ OpenAI API を選択したら、以下の設定を入力します：
 
 | 項目 | 値 |
 | --- | --- |
-| **API Key** | APIMart API キー（`sk-xxxxxxxxxxxx`） |
-| **API Host** または **API Domain** | `https://api.apimart.ai` |
+| **API Key** | DashlyAI API キー（`sk-xxxxxxxxxxxx`） |
+| **API Host** または **API Domain** | `https://api.dashlyai.cc` |
 
 
 ![API 設定](/assets/images/ja_integrations_chatbox/10f0f475_api-config.png)
@@ -51,8 +51,8 @@ Claude API を選択したら、以下の設定を入力します：
 
 | 項目 | 値 |
 | --- | --- |
-| **API Key** | APIMart API キー（`sk-xxxxxxxxxxxx`） |
-| **API Host** または **API Domain** | `https://api.apimart.ai/v1` |
+| **API Key** | DashlyAI API キー（`sk-xxxxxxxxxxxx`） |
+| **API Host** または **API Domain** | `https://api.dashlyai.cc/v1` |
 
 
 ![claude モデル](/assets/images/ja_integrations_chatbox/4ceb244f_claude.png)
@@ -60,17 +60,17 @@ Gemini API を選択したら、以下の設定を入力します：
 
 | 項目 | 値 |
 | --- | --- |
-| **API Key** | APIMart API キー（`sk-xxxxxxxxxxxx`） |
-| **API Host** または **API Domain** | `https://api.apimart.ai/` |
+| **API Key** | DashlyAI API キー（`sk-xxxxxxxxxxxx`） |
+| **API Host** または **API Domain** | `https://api.dashlyai.cc/` |
 
 
 ![Gemini](/assets/images/ja_integrations_chatbox/ac809bea_Gemini.png)
 **重要：**
 
-- OpenAI API を使用する場合、API Host は `https://api.apimart.ai` にしてください（`/v1` サフィックスなし）
-- Claude API を使用する場合、API Host は `https://api.apimart.ai/v1` にしてください（`/v1` サフィックス付き）
-- Gemini API を使用する場合、API Host は `https://api.apimart.ai/` にしてください（`/v1` サフィックスなし）
-- API Key は APIMart コンソールから取得した `sk-` で始まるものである必要があります
+- OpenAI API を使用する場合、API Host は `https://api.dashlyai.cc` にしてください（`/v1` サフィックスなし）
+- Claude API を使用する場合、API Host は `https://api.dashlyai.cc/v1` にしてください（`/v1` サフィックス付き）
+- Gemini API を使用する場合、API Host は `https://api.dashlyai.cc/` にしてください（`/v1` サフィックスなし）
+- API Key は DashlyAI コンソールから取得した `sk-` で始まるものである必要があります
 - API キーに十分な残高があることを確認してください
 ### [​](#2-3-モデルを選択)2.3 モデルを選択
 
@@ -91,8 +91,8 @@ Gemini API を選択したら、以下の設定を入力します：
 
 1. **Claude API プロバイダーに切り替え**：
    - 設定で **AI プロバイダー** を **Claude API** に変更します
-   - API Host は `https://api.apimart.ai/v1` のままにします
-   - API Key は APIMart の API キー（`sk-xxxxxxxxxxxx`）を使用します
+   - API Host は `https://api.dashlyai.cc/v1` のままにします
+   - API Key は DashlyAI の API キー（`sk-xxxxxxxxxxxx`）を使用します
 2. **またはカスタムリクエストヘッダーを追加**（OpenAI API プロバイダーを使用する場合）：
    - 一部のバージョンの ChatBox はカスタムヘッダーの追加に対応しています
    - 詳細設定でリクエストヘッダーを追加：`anthropic-version: 2023-06-01`
@@ -111,7 +111,7 @@ Gemini API を選択したら、以下の設定を入力します：
 1. メインインターフェースに戻ります
 2. 入力ボックスに質問や要求を入力します
 3. `Enter` キーを押すか、送信ボタンをクリックします
-4. AI が APIMart のモデルを使用して返信を生成します
+4. AI が DashlyAI のモデルを使用して返信を生成します
 
 ![チャットインターフェース](/assets/images/ja_integrations_chatbox/5dfc3202_chat-interface.png)
 ### [​](#モデルパラメータの調整（オプション）)モデルパラメータの調整（オプション）
@@ -148,21 +148,21 @@ ChatBox は複数の会話セッションの作成をサポートしています
 
 ## [​](#faq)FAQ
 
-### [​](#q1:-apimart-サービスに接続できない？)Q1: APIMart サービスに接続できない？
+### [​](#q1:-dashlyai-サービスに接続できない？)Q1: DashlyAI サービスに接続できない？
 
 **解決策：**
 
 1. **API Host を確認**：
-   - `https://api.apimart.ai` であることを確認
+   - `https://api.dashlyai.cc` であることを確認
    - `/v1` やその他のパスを追加しないでください
 2. **API Key を検証**：
    - API Key が `sk-` で始まることを確認
-   - [APIMart コンソール](https://apimart.ai/console/token) でキーが有効か確認してください
+   - [DashlyAI コンソール](https://dashlyai.cc/console/token) でキーが有効か確認してください
 3. **ネットワーク接続を確認**：
-   - `https://api.apimart.ai` にアクセスできることを確認
+   - `https://api.dashlyai.cc` にアクセスできることを確認
    - 中国国内の場合、プロキシの設定が必要な場合があります
 
-### [​](#q2:-モデルリストに-apimart-のモデルが表示されない？)Q2: モデルリストに APIMart のモデルが表示されない？
+### [​](#q2:-モデルリストに-dashlyai-のモデルが表示されない？)Q2: モデルリストに DashlyAI のモデルが表示されない？
 
 **解決策：**
 
@@ -186,7 +186,7 @@ ChatBox は複数の会話セッションの作成をサポートしています
 
 ### [​](#q4:-api-使用状況と費用を確認する方法は？)Q4: API 使用状況と費用を確認する方法は？
 
-[APIMart コンソール](https://apimart.ai/console) にログインして確認：
+[DashlyAI コンソール](https://dashlyai.cc/console) にログインして確認：
 
 - 📊 API 呼び出し統計
 - 💰 費用明細
@@ -255,7 +255,7 @@ ChatBox は会話履歴を保存します：
 
 ## [​](#機能)機能
 
-ChatBox + APIMart を使用すると：
+ChatBox + DashlyAI を使用すると：
 
 - 💬 **スムーズな会話** - リアルタイムのストリーミング出力でよりスムーズな体験
 - 🎯 **マルチセッション管理** - 複数の独立した会話を同時に管理
@@ -270,15 +270,15 @@ ChatBox + APIMart を使用すると：
 
 問題が発生した場合：
 
-- 📚 [APIMart ドキュメント](https://docs.apimart.ai)
+- 📚 [DashlyAI ドキュメント](https://docs.dashlyai.cc)
 - 📚 [ChatBox GitHub](https://github.com/Bin-Huang/chatbox)
 - 💬 [Discord コミュニティ](https://discord.gg/V8zqssyZ5c)
-- 🐦 [Twitter @APIMart\_](https://x.com/APIMart_)
-- 📧 技術サポート：[zhihong@apimart.ai](mailto:zhihong@apimart.ai)
+- 🐦 [Twitter @DashlyAI\_](https://x.com/DashlyAI_)
+- 📧 技術サポート：[zhihong@dashlyai.cc](mailto:zhihong@dashlyai.cc)
 
 ---
 
 
-[## APIMart を始める
+[## DashlyAI を始める
 
-今すぐ APIMart に登録して API キーを取得し、ChatBox で AI の旅を始めましょう！](https://apimart.ai)[Cherry StudioでAPIMarｔを使用する](/ja/integrations/cherry-studio)⌘I
+今すぐ DashlyAI に登録して API キーを取得し、ChatBox で AI の旅を始めましょう！](https://dashlyai.cc)[Cherry StudioでAPIMarｔを使用する](/ja/integrations/cherry-studio)⌘I

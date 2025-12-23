@@ -4,7 +4,7 @@ sidebarTitle: "APIマニュアル"
 description: "API Key を取得"
 ---
 
-GPT-5、Claude、Gemini 用の統一 OpenAI 互換エンドポイント。Base URL を `https://api.apimart.ai/v1` に変更するだけで数分で OpenAI から移行可能——既存の SDK をそのまま使用でき、コードの書き直しは不要。マルチプロバイダールーティングにより低レイテンシと高可用性を実現。透明な料金、エンタープライズ SLA、グローバル CDN 高速化。
+GPT-5、Claude、Gemini 用の統一 OpenAI 互換エンドポイント。Base URL を `https://api.dashlyai.cc/v1` に変更するだけで数分で OpenAI から移行可能——既存の SDK をそのまま使用でき、コードの書き直しは不要。マルチプロバイダールーティングにより低レイテンシと高可用性を実現。透明な料金、エンタープライズ SLA、グローバル CDN 高速化。
 ## [​](#クイックスタート)クイックスタート
 
 [## 今すぐ始める
@@ -12,7 +12,7 @@ GPT-5、Claude、Gemini 用の統一 OpenAI 互換エンドポイント。Base U
 GPT-5、Claude Sonnet 4.5、Gemini 2.0 対応の OpenAI 互換チャット API。Base URL の切り替えのみ、コード変更不要。](/ja/api-reference/texts/general/chat-completions)
 ## [​](#openai-互換エンドポイント)OpenAI 互換エンドポイント
 
-APIMart は OpenAI スタイルのエンドポイントを提供し、シームレスな移行を実現。Base URL を変更するだけで既存の SDK を継続使用可能。すべてのインターフェースは OpenAI 標準に準拠し、Claude、Gemini、Sora、VEO モデルを拡張サポート。
+DashlyAI は OpenAI スタイルのエンドポイントを提供し、シームレスな移行を実現。Base URL を変更するだけで既存の SDK を継続使用可能。すべてのインターフェースは OpenAI 標準に準拠し、Claude、Gemini、Sora、VEO モデルを拡張サポート。
 ### [​](#チャット補完-api)チャット補完 API
 
 GPT-5、GPT-4o、Claude Sonnet 4.5、Gemini 2.0 Flash 対応。OpenAI 互換 API、ストリーミング対応、低レイテンシ。
@@ -67,38 +67,38 @@ Python、Node.js、Java 用の公式 SDK。すべての SDK が OpenAI 互換で
 ```shiki
 from openai import OpenAI
 client = OpenAI(
-    base_url="https://api.apimart.ai/v1",
-    api_key="your-apimart-key"
+    base_url="https://api.dashlyai.cc/v1",
+    api_key="your-dashlyai-key"
 )
 
 ```
 ### [​](#node-js-sdk)Node.js SDK
 
-`npm install openai` でインストール。baseURL パラメータを APIMart エンドポイントに設定し、既存の統合を維持。
+`npm install openai` でインストール。baseURL パラメータを DashlyAI エンドポイントに設定し、既存の統合を維持。
 コピー
 ```shiki
 import OpenAI from 'openai';
 const client = new OpenAI({
-  baseURL: 'https://api.apimart.ai/v1',
-  apiKey: 'your-apimart-key'
+  baseURL: 'https://api.dashlyai.cc/v1',
+  apiKey: 'your-dashlyai-key'
 });
 
 ```
 ### [​](#java-sdk)Java SDK
 
-OpenAI 互換 Java クライアント。簡単な設定変更で全 APIMart モデルとプロバイダーにアクセス可能。
+OpenAI 互換 Java クライアント。簡単な設定変更で全 DashlyAI モデルとプロバイダーにアクセス可能。
 ## [​](#openai-からの移行)OpenAI からの移行
 
-5 分以内に APIMart に切り替え可能。コードの書き直し不要——Base URL と API Key の変更のみ。
+5 分以内に DashlyAI に切り替え可能。コードの書き直し不要——Base URL と API Key の変更のみ。
 1
 
 API Key を取得
 
-APIMart に登録し、[コンソールダッシュボード](https://apimart.ai/console/token)から API Key を取得。2
+DashlyAI に登録し、[コンソールダッシュボード](https://dashlyai.cc/console/token)から API Key を取得。2
 
 Base URL を更新
 
-OpenAI Base URL を APIMart エンドポイントに変更。既存の SDK 統合はそのまま動作。3
+OpenAI Base URL を DashlyAI エンドポイントに変更。既存の SDK 統合はそのまま動作。3
 
 エンドポイントをテスト
 
@@ -140,7 +140,7 @@ OpenAI 互換エンドポイント経由で音声テキスト変換とテキス�
 
 OpenAI から移行するには？
 
-Base URL を `https://api.apimart.ai/v1` に変更し、APIMart API Key を使用するだけです。既存の SDK をそのまま使用可能——コードの書き直しは不要。移行は通常 5 分以内に完了します。
+Base URL を `https://api.dashlyai.cc/v1` に変更し、DashlyAI API Key を使用するだけです。既存の SDK をそのまま使用可能——コードの書き直しは不要。移行は通常 5 分以内に完了します。
 
 SLA に含まれるものは？
 
@@ -148,7 +148,7 @@ SLA に含まれるものは？
 
 OpenAI と比較した料金は？
 
-APIMart は公式プロバイダーより手頃な透明なトークン単価を提供。サブスクリプション不要の従量課金、エンタープライズ利用でボリューム割引、隠れた費用なし。
+DashlyAI は公式プロバイダーより手頃な透明なトークン単価を提供。サブスクリプション不要の従量課金、エンタープライズ利用でボリューム割引、隠れた費用なし。
 
 レイテンシとパフォーマンスは？
 

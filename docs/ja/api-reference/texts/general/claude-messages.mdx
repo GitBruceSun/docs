@@ -4,9 +4,9 @@ sidebarTitle: "Claude Messages API"
 description: ""
 ---
 
-POSThttps://api.apimart.ai/v1/messages試すcURLPythonJavaScriptGoJavaPHPRubySwiftC#CObjective-COCamlDartRコピー
+POSThttps://api.dashlyai.cc/v1/messages試すcURLPythonJavaScriptGoJavaPHPRubySwiftC#CObjective-COCamlDartRコピー
 ```shiki
-curl https://api.apimart.ai/v1/messages \
+curl https://api.dashlyai.cc/v1/messages \
   -H "x-api-key: $API_KEY" \
   -H "anthropic-version: 2025-10-01" \
   -H "content-type: application/json" \
@@ -46,7 +46,7 @@ curl https://api.apimart.ai/v1/messages \
 ```
 ## [​](#認証)認証
 
-[​](#param-x-api-key)x-api-keystring必須認証用APIキー[APIキー管理ページ](https://apimart.ai/console/token)にアクセスしてAPIキーを取得してくださいリクエストヘッダーに追加：コピー
+[​](#param-x-api-key)x-api-keystring必須認証用APIキー[APIキー管理ページ](https://dashlyai.cc/console/token)にアクセスしてAPIキーを取得してくださいリクエストヘッダーに追加：コピー
 ```shiki
 x-api-key: YOUR_API_KEY
 
@@ -219,7 +219,7 @@ import anthropic
 
 client = anthropic.Anthropic(
     api_key="YOUR_API_KEY",
-    base_url="https://api.apimart.ai"
+    base_url="https://api.dashlyai.cc"
 )
 
 message = client.messages.create(
@@ -465,7 +465,7 @@ import anthropic
 
 client = anthropic.Anthropic(
     api_key="YOUR_API_KEY",
-    base_url="https://api.apimart.ai"
+    base_url="https://api.dashlyai.cc"
 )
 
 with client.messages.stream(
@@ -487,7 +487,7 @@ import Anthropic from '@anthropic-ai/sdk';
 
 const client = new Anthropic({
   apiKey: process.env.API_KEY,
-  baseURL: 'https://api.apimart.ai'
+  baseURL: 'https://api.dashlyai.cc'
 });
 
 const stream = await client.messages.stream({

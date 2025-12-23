@@ -4,10 +4,10 @@ sidebarTitle: "汎用チャットAPI"
 description: "表示 メッセージオブジェクトの構造"
 ---
 
-POSThttps://api.apimart.ai/v1/chat/completions試すcURLPythonJavaScriptGoJavaPHPRubySwiftC#CObjective-COCamlDartRコピー
+POSThttps://api.dashlyai.cc/v1/chat/completions試すcURLPythonJavaScriptGoJavaPHPRubySwiftC#CObjective-COCamlDartRコピー
 ```shiki
 curl --request POST \
-  --url https://api.apimart.ai/v1/chat/completions \
+  --url https://api.dashlyai.cc/v1/chat/completions \
   --header 'Authorization: Bearer <token>' \
   --header 'Content-Type: application/json' \
   --data '{
@@ -55,7 +55,7 @@ curl --request POST \
 ```
 ## [​](#認証)認証
 
-[​](#param-authorization)Authorizationstring必須すべてのAPIエンドポイントはBearer Token認証が必要ですAPIキーの取得方法：[APIキー管理ページ](https://apimart.ai/console/token)にアクセスしてAPIキーを取得してくださいリクエストヘッダーに追加：コピー
+[​](#param-authorization)Authorizationstring必須すべてのAPIエンドポイントはBearer Token認証が必要ですAPIキーの取得方法：[APIキー管理ページ](https://dashlyai.cc/console/token)にアクセスしてAPIキーを取得してくださいリクエストヘッダーに追加：コピー
 ```shiki
 Authorization: Bearer YOUR_API_KEY
 
@@ -75,7 +75,7 @@ Authorization: Bearer YOUR_API_KEY
 
 表示 メッセージオブジェクトの構造
 
-[​](#param-role)roleenum<string>デフォルト:"user"必須役割タイプ
+[​](#param-role)roleenum (string)デフォルト:"user"必須役割タイプ
 
 - `user` - ユーザーメッセージ
 - `assistant` - AI応答（複数ターン用）
@@ -243,4 +243,4 @@ Authorization: Bearer YOUR_API_KEY
 }
 
 ```
-[APIMart — OpenAI 互換 API ゲートウェイ（GPT-5、Claude、Gemini）](/ja)[Claude Messages API](/ja/api-reference/texts/general/claude-messages)⌘I
+[DashlyAI — OpenAI 互換 API ゲートウェイ（GPT-5、Claude、Gemini）](/ja)[Claude Messages API](/ja/api-reference/texts/general/claude-messages)⌘I

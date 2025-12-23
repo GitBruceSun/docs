@@ -4,10 +4,10 @@ sidebarTitle: "Gemini ネイティブ形式"
 description: "表示 contents オブジェクト構造"
 ---
 
-POSThttps://api.apimart.ai/v1beta/models/{model}:{method}試すcURLPythonJavaScriptGoJavaPHPRubyコピー
+POSThttps://api.dashlyai.cc/v1beta/models/{model}:{method}試すcURLPythonJavaScriptGoJavaPHPRubyコピー
 ```shiki
 curl --request POST \
-  --url https://api.apimart.ai/v1beta/models/gemini-2.5-pro:generateContent \
+  --url https://api.dashlyai.cc/v1beta/models/gemini-2.5-pro:generateContent \
   --header 'Authorization: Bearer <token>' \
   --header 'Content-Type: application/json' \
   --data '{
@@ -75,7 +75,7 @@ curl --request POST \
 ```
 ## [​](#認証)認証
 
-[​](#param-authorization)Authorizationstring必須すべてのAPIエンドポイントにはBearer Token認証が必要ですAPIキーの取得:[APIキー管理ページ](https://apimart.ai/console/token)にアクセスしてAPIキーを取得してくださいリクエストヘッダーに追加:コピー
+[​](#param-authorization)Authorizationstring必須すべてのAPIエンドポイントにはBearer Token認証が必要ですAPIキーの取得:[APIキー管理ページ](https://dashlyai.cc/console/token)にアクセスしてAPIキーを取得してくださいリクエストヘッダーに追加:コピー
 ```shiki
 Authorization: Bearer YOUR_API_KEY
 
@@ -89,7 +89,7 @@ Authorization: Bearer YOUR_API_KEY
 - `gemini-2.5-flash-lite` - Gemini 2.5 超軽量版
 - `gemini-2.5-pro-thinking` - Gemini 2.5 Pro 深層思考版
 
-[​](#param-method)methodenum<string>必須生成方法（クイックスタートには `generateContent` を推奨）:
+[​](#param-method)methodenum (string)必須生成方法（クイックスタートには `generateContent` を推奨）:
 
 - `generateContent`: 完全なレスポンスを待って一度に返す
 - `streamGenerateContent`: ストリーム形式で段階的にコンテンツを返す

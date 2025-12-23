@@ -11,11 +11,11 @@ description: ""
 1. **已安装 ChatBox**  
    
    从 [ChatBox GitHub](https://github.com/Bin-Huang/chatbox) 下载并安装适合您操作系统的版本，或访问 [ChatBox 官网](https://chatboxai.app/)
-2. **已获取 APIMart API 密钥**  
+2. **已获取 DashlyAI API 密钥**  
    
-   登录 [APIMart 控制台](https://apimart.ai/console/token) 获取您的 API 密钥（以 `sk-` 开头）
+   登录 [DashlyAI 控制台](https://dashlyai.cc/console/token) 获取您的 API 密钥（以 `sk-` 开头）
 
-**提示：** 如果还没有 APIMart 账户，请先在 [APIMart](https://apimart.ai) 注册并获取 API 密钥。
+**提示：** 如果还没有 DashlyAI 账户，请先在 [DashlyAI](https://dashlyai.cc) 注册并获取 API 密钥。
 ## [​](#第一步：启动-chatbox-并开始配置)第一步：启动 ChatBox 并开始配置
 
 首次启动 ChatBox 或添加新的 AI 提供商时：
@@ -26,7 +26,7 @@ description: ""
 4. 如果已经配置过，可以点击左下角的 **⚙️ 设置** 图标，或使用快捷键 `Ctrl+,` (Windows/Linux) / `Cmd+,` (macOS)
 
 ![ChatBox 启动配置向导](/assets/images/cn_integrations_chatbox/a6b4b59a_main-interface.png)
-## [​](#第二步：配置-apimart-api)第二步：配置 APIMart API
+## [​](#第二步：配置-dashlyai-api)第二步：配置 DashlyAI API
 
 ### [​](#2-1-选择-ai-模型提供商)2.1 选择 AI 模型提供商
 
@@ -42,8 +42,8 @@ description: ""
 
 | 配置项 | 填写内容 |
 | --- | --- |
-| **API Key** | 您的 APIMart API 密钥（`sk-xxxxxxxxxxxx`） |
-| **API Host** 或 **API Domain** | `https://api.apimart.ai` |
+| **API Key** | 您的 DashlyAI API 密钥（`sk-xxxxxxxxxxxx`） |
+| **API Host** 或 **API Domain** | `https://api.dashlyai.cc` |
 
 
 ![API 配置](/assets/images/cn_integrations_chatbox/10f0f475_api-config.png)
@@ -51,8 +51,8 @@ description: ""
 
 | 配置项 | 填写内容 |
 | --- | --- |
-| **API Key** | 您的 APIMart API 密钥（`sk-xxxxxxxxxxxx`） |
-| **API Host** 或 **API Domain** | `https://api.apimart.ai/v1` |
+| **API Key** | 您的 DashlyAI API 密钥（`sk-xxxxxxxxxxxx`） |
+| **API Host** 或 **API Domain** | `https://api.dashlyai.cc/v1` |
 
 
 ![claude模型](/assets/images/cn_integrations_chatbox/4ceb244f_claude.png)
@@ -60,17 +60,17 @@ description: ""
 
 | 配置项 | 填写内容 |
 | --- | --- |
-| **API Key** | 您的 APIMart API 密钥（`sk-xxxxxxxxxxxx`） |
-| **API Host** 或 **API Domain** | `https://api.apimart.ai/` |
+| **API Key** | 您的 DashlyAI API 密钥（`sk-xxxxxxxxxxxx`） |
+| **API Host** 或 **API Domain** | `https://api.dashlyai.cc/` |
 
 
 ![Gemini](/assets/images/cn_integrations_chatbox/ac809bea_Gemini.png)
 **重要提示：**
 
-- 使用 OpenAI API 时，API Host 应填写 `https://api.apimart.ai`（不包含 `/v1` 后缀）
-- 使用 Claude API 时，API Host 应填写 `https://api.apimart.ai/v1`（包含 `/v1` 后缀）
-- 使用 Gemini API 时，API Host 应填写 `https://api.apimart.ai/`（不包含 `/v1` 后缀）
-- API Key 必须是从 APIMart 控制台获取的以 `sk-` 开头的密钥
+- 使用 OpenAI API 时，API Host 应填写 `https://api.dashlyai.cc`（不包含 `/v1` 后缀）
+- 使用 Claude API 时，API Host 应填写 `https://api.dashlyai.cc/v1`（包含 `/v1` 后缀）
+- 使用 Gemini API 时，API Host 应填写 `https://api.dashlyai.cc/`（不包含 `/v1` 后缀）
+- API Key 必须是从 DashlyAI 控制台获取的以 `sk-` 开头的密钥
 - 确保您的 API 密钥有足够的余额
 ### [​](#2-3-选择模型)2.3 选择模型
 
@@ -91,8 +91,8 @@ description: ""
 
 1. **切换到 Claude API 提供商**：
    - 在设置中将 **AI 模型提供商** 改为 **Claude API**
-   - API Host 保持填写 `https://api.apimart.ai/v1`
-   - API Key 使用您的 APIMart API 密钥（`sk-xxxxxxxxxxxx`）
+   - API Host 保持填写 `https://api.dashlyai.cc/v1`
+   - API Key 使用您的 DashlyAI API 密钥（`sk-xxxxxxxxxxxx`）
 2. **或者添加自定义请求头**（如果使用 OpenAI API 提供商）：
    - 某些版本的 ChatBox 支持添加自定义 Headers
    - 在高级设置中添加请求头：`anthropic-version: 2023-06-01`
@@ -110,7 +110,7 @@ description: ""
 1. 返回主界面
 2. 在输入框中输入您的问题或需求
 3. 按 `Enter` 或点击发送按钮
-4. AI 将使用 APIMart 的模型为您生成回复
+4. AI 将使用 DashlyAI 的模型为您生成回复
 
 ![对话界面](/assets/images/cn_integrations_chatbox/5dfc3202_chat-interface.png)
 ### [​](#调整模型参数（可选）)调整模型参数（可选）
@@ -147,21 +147,21 @@ ChatBox 支持创建多个对话会话：
 
 ## [​](#常见问题)常见问题
 
-### [​](#q1:-无法连接到-apimart-服务？)Q1: 无法连接到 APIMart 服务？
+### [​](#q1:-无法连接到-dashlyai-服务？)Q1: 无法连接到 DashlyAI 服务？
 
 **解决方案：**
 
 1. **检查 API Host**：
-   - 确保填写的是 `https://api.apimart.ai`
+   - 确保填写的是 `https://api.dashlyai.cc`
    - 不要添加 `/v1` 或其他路径
 2. **验证 API Key**：
    - 确认 API Key 正确且以 `sk-` 开头
-   - 在 [APIMart 控制台](https://apimart.ai/console/token) 检查密钥是否有效
+   - 在 [DashlyAI 控制台](https://dashlyai.cc/console/token) 检查密钥是否有效
 3. **检查网络连接**：
-   - 确保能够访问 `https://api.apimart.ai`
+   - 确保能够访问 `https://api.dashlyai.cc`
    - 如果在国内，可能需要配置代理
 
-### [​](#q2:-模型列表中没有显示-apimart-的模型？)Q2: 模型列表中没有显示 APIMart 的模型？
+### [​](#q2:-模型列表中没有显示-dashlyai-的模型？)Q2: 模型列表中没有显示 DashlyAI 的模型？
 
 **解决方案：**
 
@@ -185,7 +185,7 @@ ChatBox 支持创建多个对话会话：
 
 ### [​](#q4:-如何查看-api-使用情况和费用？)Q4: 如何查看 API 使用情况和费用？
 
-登录 [APIMart 控制台](https://apimart.ai/console) 查看：
+登录 [DashlyAI 控制台](https://dashlyai.cc/console) 查看：
 
 - 📊 API 调用统计
 - 💰 费用明细
@@ -254,7 +254,7 @@ ChatBox 会保存对话历史：
 
 ## [​](#功能特性)功能特性
 
-使用 ChatBox + APIMart，您可以：
+使用 ChatBox + DashlyAI，您可以：
 
 - 💬 **流畅对话** - 实时流式输出，体验更流畅
 - 🎯 **多会话管理** - 同时管理多个独立对话
@@ -269,15 +269,15 @@ ChatBox 会保存对话历史：
 
 如果您在使用过程中遇到任何问题：
 
-- 📚 [APIMart 文档中心](https://docs.apimart.ai)
+- 📚 [DashlyAI 文档中心](https://docs.dashlyai.cc)
 - 📚 [ChatBox GitHub](https://github.com/Bin-Huang/chatbox)
 - 💬 [Discord 社区](https://discord.gg/V8zqssyZ5c)
-- 🐦 [Twitter @APIMart\_](https://x.com/APIMart_)
-- 📧 技术支持：[zhihong@apimart.ai](mailto:zhihong@apimart.ai)
+- 🐦 [Twitter @DashlyAI\_](https://x.com/DashlyAI_)
+- 📧 技术支持：[zhihong@dashlyai.cc](mailto:zhihong@dashlyai.cc)
 
 ---
 
 
-[## 开始使用 APIMart
+[## 开始使用 DashlyAI
 
-立即注册 APIMart，获取您的 API 密钥，在 ChatBox 中开启 AI 之旅！](https://apimart.ai)[在 Cherry Studio 中使用 APIMart](/cn/integrations/cherry-studio)⌘I
+立即注册 DashlyAI，获取您的 API 密钥，在 ChatBox 中开启 AI 之旅！](https://dashlyai.cc)[在 Cherry Studio 中使用 DashlyAI](/cn/integrations/cherry-studio)⌘I

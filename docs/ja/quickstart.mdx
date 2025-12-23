@@ -9,7 +9,7 @@ description: ""
 APIサービスへようこそ！このガイドでは、画像と動画生成を素早く始める方法を説明します。
 ## [​](#ステップ1：apiキーを取得する)ステップ1：APIキーを取得する
 
-1. [APIキー管理ページ](https://apimart.ai/console/token)にアクセス
+1. [APIキー管理ページ](https://dashlyai.cc/console/token)にアクセス
 2. アカウントにサインインする
 3. 新しいAPIキーを作成する
 4. キーを安全に保存する（一度だけ表示されます）
@@ -37,7 +37,7 @@ APIサービスへようこそ！このガイドでは、画像と動画生成�
 
 コピー
 ```shiki
-curl -X POST https://api.apimart.ai/v1/chat/completions \
+curl -X POST https://api.dashlyai.cc/v1/chat/completions \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -55,7 +55,7 @@ curl -X POST https://api.apimart.ai/v1/chat/completions \
 
 コピー
 ```shiki
-curl -X POST https://api.apimart.ai/v1/images/generations \
+curl -X POST https://api.dashlyai.cc/v1/images/generations \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -70,7 +70,7 @@ curl -X POST https://api.apimart.ai/v1/images/generations \
 
 コピー
 ```shiki
-curl -X POST https://api.apimart.ai/v1/videos/generations \
+curl -X POST https://api.dashlyai.cc/v1/videos/generations \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -86,7 +86,7 @@ curl -X POST https://api.apimart.ai/v1/videos/generations \
 非同期処理を使用しているため、タスクのステータスを照会して結果を取得する必要があります。
 コピー
 ```shiki
-curl -X GET https://api.apimart.ai/v1/tasks/YOUR_TASK_ID \
+curl -X GET https://api.dashlyai.cc/v1/tasks/YOUR_TASK_ID \
   -H "Authorization: Bearer YOUR_API_KEY"
 
 ```

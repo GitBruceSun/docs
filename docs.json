@@ -1,221 +1,251 @@
 {
-  "$schema": "https://mintlify.com/schema.json",
-  "name": "APIMart Documentation",
-  "logo": {
-    "dark": "/logo/dark.svg",
-    "light": "/logo/light.svg"
-  },
-  "favicon": "/favicon.svg",
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "DashlyAI Documentation",
   "colors": {
     "primary": "#0D9373",
     "light": "#07C983",
-    "dark": "#0D9373",
-    "anchors": {
-      "from": "#0D9373",
-      "to": "#07C983"
+    "dark": "#0D9373"
+  },
+  "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@dashlyai.cc"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://dashlyai.cc/dashboard"
     }
   },
-  "topbarLinks": [
-    {
-      "name": "Support",
-      "url": "mailto:support@apimart.ai"
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "🇺🇸 EN",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "docs/index",
+              "docs/en"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "docs/en/integrations/chatbox"
+            ]
+          },
+          {
+            "group": "Text API",
+            "pages": [
+              "docs/en/api-reference/texts/general/chat-completions",
+              "docs/en/api-reference/texts/general/claude-messages",
+              "docs/en/api-reference/texts/gemini/quickstart",
+              "docs/en/api-reference/texts/openai/responses"
+            ]
+          },
+          {
+            "group": "Image API",
+            "pages": [
+              "docs/en/api-reference/images/gpt-4o/generation"
+            ]
+          },
+          {
+            "group": "Video API",
+            "pages": [
+              "docs/en/api-reference/videos/veo3/generation"
+            ]
+          },
+          {
+            "group": "Audio API",
+            "pages": [
+              "docs/en/api-reference/audios/whisper-1",
+              "docs/en/api-reference/audios/tts"
+            ]
+          },
+          {
+            "group": "Task Management",
+            "pages": [
+              "docs/en/api-reference/tasks/status"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "docs/en/api-reference/account/token-balance",
+              "docs/en/api-reference/account/user-balance"
+            ]
+          },
+          {
+            "group": "Other",
+            "pages": [
+              "docs/en/quickstart",
+              "docs/en/faqs"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "🇨🇳 中文",
+        "groups": [
+          {
+            "group": "概览",
+            "pages": [
+              "docs/cn/index",
+              "docs/cn/cn"
+            ]
+          },
+          {
+            "group": "集成指南",
+            "pages": [
+              "docs/cn/integrations/chatbox"
+            ]
+          },
+          {
+            "group": "文字 API",
+            "pages": [
+              "docs/cn/api-reference/texts/general/chat-completions",
+              "docs/cn/api-reference/texts/general/claude-messages",
+              "docs/cn/api-reference/texts/gemini/quickstart",
+              "docs/cn/api-reference/texts/openai/responses"
+            ]
+          },
+          {
+            "group": "图像 API",
+            "pages": [
+              "docs/cn/api-reference/images/gpt-4o/generation"
+            ]
+          },
+          {
+            "group": "视频 API",
+            "pages": [
+              "docs/cn/api-reference/videos/veo3/generation"
+            ]
+          },
+          {
+            "group": "音频 API",
+            "pages": [
+              "docs/cn/api-reference/audios/whisper-1",
+              "docs/cn/api-reference/audios/tts"
+            ]
+          },
+          {
+            "group": "任务管理",
+            "pages": [
+              "docs/cn/api-reference/tasks/status"
+            ]
+          },
+          {
+            "group": "账户",
+            "pages": [
+              "docs/cn/api-reference/account/token-balance",
+              "docs/cn/api-reference/account/user-balance"
+            ]
+          },
+          {
+            "group": "其他",
+            "pages": [
+              "docs/cn/quickstart",
+              "docs/cn/faqs"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "🇯🇵 日本語",
+        "groups": [
+          {
+            "group": "概要",
+            "pages": [
+              "docs/ja/index",
+              "docs/ja/ja"
+            ]
+          },
+          {
+            "group": "統合ガイド",
+            "pages": [
+              "docs/ja/integrations/chatbox"
+            ]
+          },
+          {
+            "group": "テキスト API",
+            "pages": [
+              "docs/ja/api-reference/texts/general/chat-completions",
+              "docs/ja/api-reference/texts/general/claude-messages",
+              "docs/ja/api-reference/texts/gemini/quickstart",
+              "docs/ja/api-reference/texts/openai/responses"
+            ]
+          },
+          {
+            "group": "画像 API",
+            "pages": [
+              "docs/ja/api-reference/images/gpt-4o/generation"
+            ]
+          },
+          {
+            "group": "動画 API",
+            "pages": [
+              "docs/ja/api-reference/videos/veo3/generation"
+            ]
+          },
+          {
+            "group": "オーディオ API",
+            "pages": [
+              "docs/ja/api-reference/audios/whisper-1",
+              "docs/ja/api-reference/audios/tts"
+            ]
+          },
+          {
+            "group": "タスク管理",
+            "pages": [
+              "docs/ja/api-reference/tasks/status"
+            ]
+          },
+          {
+            "group": "アカウント",
+            "pages": [
+              "docs/ja/api-reference/account/token-balance",
+              "docs/ja/api-reference/account/user-balance"
+            ]
+          },
+          {
+            "group": "その他",
+            "pages": [
+              "docs/ja/quickstart",
+              "docs/ja/faqs"
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Documentation",
+          "href": "https://docs.dashlyai.cc",
+          "icon": "book-open-cover"
+        },
+        {
+          "anchor": "Community",
+          "href": "https://discord.gg/dashlyai",
+          "icon": "discord"
+        }
+      ]
     }
-  ],
-  "topbarCtaButton": {
-    "name": "Dashboard",
-    "url": "https://apimart.ai/dashboard"
   },
-  "tabs": [
-    {
-      "name": "API Reference",
-      "url": "api-reference"
+  "footer": {
+    "socials": {
+      "x": "https://x.com/dashlyai",
+      "github": "https://github.com/dashlyai",
+      "linkedin": "https://linkedin.com/company/dashlyai"
     }
-  ],
-  "anchors": [
-    {
-      "name": "Documentation",
-      "icon": "book-open-cover",
-      "url": "https://docs.apimart.ai"
-    },
-    {
-      "name": "Community",
-      "icon": "discord",
-      "url": "https://discord.gg/apimart"
-    }
-  ],
-  "footerSocials": {
-    "x": "https://x.com/apimart",
-    "github": "https://github.com/apimart",
-    "linkedin": "https://linkedin.com/company/apimart"
-  },
-  "navigation": [
-    {
-      "group": "Overview",
-      "pages": [
-        "index",
-        "en"
-      ]
-    },
-    {
-      "group": "Text Series",
-      "pages": [
-        "en/integrations/chatbox",
-        "en/api-reference/texts/general/chat-completions",
-        "en/api-reference/texts/general/claude-messages",
-        "en/api-reference/texts/gemini/quickstart",
-        "en/api-reference/texts/openai/responses"
-      ]
-    },
-    {
-      "group": "Image Series",
-      "pages": [
-        "en/api-reference/images/gpt-4o/generation"
-      ]
-    },
-    {
-      "group": "Video Series",
-      "pages": [
-        "en/api-reference/videos/veo3/generation"
-      ]
-    },
-    {
-      "group": "Audio Series",
-      "pages": [
-        "en/api-reference/audios/whisper-1",
-        "en/api-reference/audios/tts"
-      ]
-    },
-    {
-      "group": "Task Management",
-      "pages": [
-        "en/api-reference/tasks/status"
-      ]
-    },
-    {
-      "group": "Account Management",
-      "pages": [
-        "en/api-reference/account/token-balance",
-        "en/api-reference/account/user-balance"
-      ]
-    },
-    {
-      "group": "Other",
-      "pages": [
-        "en/quickstart",
-        "en/faqs"
-      ]
-    },
-    {
-      "group": "概览",
-      "pages": [
-        "cn/index",
-        "cn/cn"
-      ]
-    },
-    {
-      "group": "文字系列",
-      "pages": [
-        "cn/integrations/chatbox",
-        "cn/api-reference/texts/general/chat-completions",
-        "cn/api-reference/texts/general/claude-messages",
-        "cn/api-reference/texts/gemini/quickstart",
-        "cn/api-reference/texts/openai/responses"
-      ]
-    },
-    {
-      "group": "图像系列",
-      "pages": [
-        "cn/api-reference/images/gpt-4o/generation"
-      ]
-    },
-    {
-      "group": "视频系列",
-      "pages": [
-        "cn/api-reference/videos/veo3/generation"
-      ]
-    },
-    {
-      "group": "音频系列",
-      "pages": [
-        "cn/api-reference/audios/whisper-1",
-        "cn/api-reference/audios/tts"
-      ]
-    },
-    {
-      "group": "任务管理",
-      "pages": [
-        "cn/api-reference/tasks/status"
-      ]
-    },
-    {
-      "group": "账户管理",
-      "pages": [
-        "cn/api-reference/account/token-balance",
-        "cn/api-reference/account/user-balance"
-      ]
-    },
-    {
-      "group": "其他",
-      "pages": [
-        "cn/quickstart",
-        "cn/faqs"
-      ]
-    },
-    {
-      "group": "概要",
-      "pages": [
-        "ja/index",
-        "ja/ja"
-      ]
-    },
-    {
-      "group": "テキストシリーズ",
-      "pages": [
-        "ja/integrations/chatbox",
-        "ja/api-reference/texts/general/chat-completions",
-        "ja/api-reference/texts/general/claude-messages",
-        "ja/api-reference/texts/gemini/quickstart",
-        "ja/api-reference/texts/openai/responses"
-      ]
-    },
-    {
-      "group": "画像シリーズ",
-      "pages": [
-        "ja/api-reference/images/gpt-4o/generation"
-      ]
-    },
-    {
-      "group": "動画シリーズ",
-      "pages": [
-        "ja/api-reference/videos/veo3/generation"
-      ]
-    },
-    {
-      "group": "オーディオシリーズ",
-      "pages": [
-        "ja/api-reference/audios/whisper-1",
-        "ja/api-reference/audios/tts"
-      ]
-    },
-    {
-      "group": "タスク管理",
-      "pages": [
-        "ja/api-reference/tasks/status"
-      ]
-    },
-    {
-      "group": "アカウント管理",
-      "pages": [
-        "ja/api-reference/account/token-balance",
-        "ja/api-reference/account/user-balance"
-      ]
-    },
-    {
-      "group": "その他",
-      "pages": [
-        "ja/quickstart",
-        "ja/faqs"
-      ]
-    }
-  ]
+  }
 }
